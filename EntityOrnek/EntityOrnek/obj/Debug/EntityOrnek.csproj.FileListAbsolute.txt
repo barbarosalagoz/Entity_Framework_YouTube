@@ -1,0 +1,17 @@
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.csproj.AssemblyReference.cache
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.Form1.resources
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.Properties.Resources.resources
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.csproj.GenerateResource.cache
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.csproj.CoreCompileInputs.cache
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityOrnek.exe.config
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityOrnek.exe
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityOrnek.pdb
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityFramework.dll
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityFramework.SqlServer.dll
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityFramework.xml
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\EntityFramework.SqlServer.xml
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\de\EntityFramework.resources.dll
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\bin\Debug\de\EntityFramework.SqlServer.resources.dll
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOr.DE0246B1.Up2Date
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.exe
+D:\Youtube Entity Framework\EntityOrnek\EntityOrnek\obj\Debug\EntityOrnek.pdb
